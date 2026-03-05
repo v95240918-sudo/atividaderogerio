@@ -1,0 +1,8 @@
+def main():
+    numero = float(input("Digite um número: "))
+    if numero >= 0:
+        print("Positivo")
+    else:
+        print("Negativo")
+
+main()
